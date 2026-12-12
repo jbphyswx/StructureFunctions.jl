@@ -12,5 +12,5 @@ StaticArrays = "90137ffa-7385-5640-81b9-e52037218182"
 StructureFunctions = "e93fee26-4d5e-49c1-899d-490508cfd19b"
 
 [sources]
-ComputationalBackends = {url = "https://github.com/jbphyswx/ComputationalBackends.jl"}
-StructureFunctions = { path = ".." }
+ComputationalBackends = {rev = "main", url = "https://github.com/jbphyswx/ComputationalBackends.jl"}
+StructureFunctions = {path = ".."}

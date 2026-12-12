@@ -8,12 +8,12 @@ OhMyThreads = "67456a42-1dca-4109-a031-0a68de7e3ad5"
 Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
 StructureFunctions = "e93fee26-4d5e-49c1-899d-490508cfd19b"
 
+[sources]
+ComputationalBackends = {rev = "main", url = "https://github.com/jbphyswx/ComputationalBackends.jl"}
+FlowTransformBindings = {rev = "main", url = "https://github.com/jbphyswx/FlowTransformBindings.jl"}
+NUFSHT = {rev = "main", url = "https://github.com/jbphyswx/NUFSHT.jl"}
+StructureFunctions = {path = ".."}
+
 [compat]
 OhMyThreads = "0.8"
 julia = "1.12"
-
-[sources]
-ComputationalBackends = { url = "https://github.com/jbphyswx/ComputationalBackends.jl" }
-NUFSHT = { url = "https://github.com/jbphyswx/NUFSHT.jl" }
-FlowTransformBindings = { url = "https://github.com/jbphyswx/FlowTransformBindings.jl" }
-StructureFunctions = { path = ".." }

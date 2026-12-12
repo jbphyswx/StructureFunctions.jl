@@ -33,8 +33,9 @@ StructureFunctions = "e93fee26-4d5e-49c1-899d-490508cfd19b"
 Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
 
 [sources]
-ComputationalBackends = {url = "https://github.com/jbphyswx/ComputationalBackends.jl"}
-FlowGeometries = {url = "https://github.com/jbphyswx/FlowGeometries.jl"}
-FlowTransformBindings = { url = "https://github.com/jbphyswx/FlowTransformBindings.jl" }
-NUFSHT = {url = "https://github.com/jbphyswx/NUFSHT.jl"}
-SpectralBackends = {url = "https://github.com/jbphyswx/SpectralBackends.jl"}
+ComputationalBackends = {rev = "main", url = "https://github.com/jbphyswx/ComputationalBackends.jl"}
+FlowGeometries = {rev = "main", url = "https://github.com/jbphyswx/FlowGeometries.jl"}
+FlowTransformBindings = {rev = "main", url = "https://github.com/jbphyswx/FlowTransformBindings.jl"}
+NUFSHT = {rev = "main", url = "https://github.com/jbphyswx/NUFSHT.jl"}
+SpectralBackends = {rev = "main", url = "https://github.com/jbphyswx/SpectralBackends.jl"}
+StructureFunctions = { path = ".." }
